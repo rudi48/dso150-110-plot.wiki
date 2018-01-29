@@ -655,8 +655,8 @@ class="anchor"></span>
 
         <span id="line-278" class="anchor"></span>
 
-The program **dso150\_p23.py** can be seen and downloaded 
-[here](https://github.com/rudi48/dso150-110-plot/blob/master/dso150_p23.py).
+The program **dso150\_p23.py** can be seen and 
+[downloaded here](https://github.com/rudi48/dso150-110-plot/blob/master/dso150_p23.py).
 
 
 **GNUplot** shows one goody in the **lower left corner** of the plot. It
