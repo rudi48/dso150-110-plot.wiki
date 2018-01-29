@@ -98,16 +98,7 @@ you can **magnify the pictures** (and download) with a **mouse click**
 on it. <span id="line-21" class="anchor"></span><span id="line-22"
 class="anchor"></span><span id="line-23" class="anchor"></span>
 
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><p><a href="http://www.rudiswiki.de/wiki9/JyeTechDSO150?action=AttachFile&amp;do=view&amp;target=DSO150_DSC07450.jpg" class="attachment" title="{{attachment:DSO150_DSC07450.jpg|attachment:DSO150_DSC07450.jpg|width=&quot;400&quot;}}"><img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/JyeTechDSO150_003.jpg" title="attachment:DSO150_DSC07450.jpg" alt="attachment:DSO150_DSC07450.jpg" class="attachment" width="400" /></a></p></td>
-</tr>
-</tbody>
-</table>
+![DSO150_DSC07450.jpg](https://github.com/rudi48/dso150-110-plot/blob/master/DSO150_DSC07450.jpg)
 
 <span id="line-24" class="anchor"></span>
 
