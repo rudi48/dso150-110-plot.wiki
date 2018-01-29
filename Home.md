@@ -81,7 +81,7 @@ available, e.g.
     -   **1 channel** only. <span id="line-17"
         class="anchor"></span><span id="line-18" class="anchor"></span>
 
-<img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/alert.png" title="/!\" alt="/!\" width="15" height="15" />
+![alert](https://github.com/rudi48/dso150-110-plot/blob/master/alert.png)
 Since firmware **version 113-15001-110** it is necessary, to ask for an
 **activation code** via Email. You need to send the **8 character code**
 (board PID = PCB IDentity) which is on a **bar-code label** on the main
@@ -93,7 +93,8 @@ not enter this number, the rotary encoder will appear malfunction. <span
 id="line-19" class="anchor"></span><span id="line-20"
 class="anchor"></span>
 
-<img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/alert.png" title="/!\" alt="/!\" width="15" height="15" />
+
+![alert](https://github.com/rudi48/dso150-110-plot/blob/master/alert.png)
 you can **magnify the pictures** (and download) with a **mouse click**
 on it. <span id="line-21" class="anchor"></span><span id="line-22"
 class="anchor"></span><span id="line-23" class="anchor"></span>
