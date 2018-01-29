@@ -170,16 +170,7 @@ In order to make the DSO more useful, **three modifications** are made.
 <span id="line-55" class="anchor"></span><span id="line-56"
 class="anchor"></span>
 
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><p><a href="http://www.rudiswiki.de/wiki9/JyeTechDSO150?action=AttachFile&amp;do=view&amp;target=DSO150_USB-UART_DSC07467.jpg" class="attachment" title="{{attachment:DSO150_USB-UART_DSC07467.jpg|attachment:DSO150_USB-UART_DSC07467.jpg|width=&quot;400&quot;}}"><img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/JyeTechDSO150.jpg" title="attachment:DSO150_USB-UART_DSC07467.jpg" alt="attachment:DSO150_USB-UART_DSC07467.jpg" class="attachment" width="400" /></a></p></td>
-</tr>
-</tbody>
-</table>
+![DSO150_USB-UART_DSC07467.jpg](https://github.com/rudi48/dso150-110-plot/blob/master/DSO150_USB-UART_DSC07467.jpg)
 
 <span id="line-57" class="anchor"></span>
 
@@ -196,7 +187,7 @@ To **connect** to the DSO150 you need a **DC plug** 5.5/2.1 mm (e.g.
 ebay.de ID no. 152190640539, for about 10 pc. 2 EUR). <span id="line-61"
 class="anchor"></span><span id="line-62" class="anchor"></span>
 
-<img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/alert.png" title="/!\" alt="/!\" width="15" height="15" />
+![alert](https://github.com/rudi48/dso150-110-plot/blob/master/alert.png)
 Because of the **low voltage** (&gt;7.6 V at 50% of the capacity of NiMH
 batteries) you need to short the **inverse-polarity protection diode**.
 See the **picture** on the right for the **wiring**. The **voltage
@@ -215,16 +206,7 @@ supply wiring. <span id="line-67" class="anchor"></span><span
 id="line-68" class="anchor"></span><span id="line-69"
 class="anchor"></span><span id="line-70" class="anchor"></span>
 
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><p><a href="http://www.rudiswiki.de/wiki9/JyeTechDSO150?action=AttachFile&amp;do=view&amp;target=DSO150_USB-UART_cutout_DSC07478.jpg" class="attachment" title="{{attachment:DSO150_USB-UART_cutout_DSC07478.jpg|attachment:DSO150_USB-UART_cutout_DSC07478.jpg|width=&quot;400&quot;}}"><img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/JyeTechDSO150_002.jpg" title="attachment:DSO150_USB-UART_cutout_DSC07478.jpg" alt="attachment:DSO150_USB-UART_cutout_DSC07478.jpg" class="attachment" width="400" /></a></p></td>
-</tr>
-</tbody>
-</table>
+![DSO150_USB-UART_DSC07467.jpg](https://github.com/rudi48/dso150-110-plot/blob/master/DSO150_USB-UART_cutout_DSC07478.jpg)
 
 <span id="line-71" class="anchor"></span>
 
@@ -264,16 +246,7 @@ and J2** are routed with wires to **2mm spacing posts**, see the
 are thin and have a good isolation. <span id="line-84"
 class="anchor"></span><span id="line-85" class="anchor"></span>
 
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><p><a href="http://www.rudiswiki.de/wiki9/JyeTechDSO150?action=AttachFile&amp;do=view&amp;target=DSO150_jumper_DSC07463.jpg" class="attachment" title="{{attachment:DSO150_jumper_DSC07463.jpg|attachment:DSO150_jumper_DSC07463.jpg|width=&quot;400&quot;}}"><img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/JyeTechDSO150_004.jpg" title="attachment:DSO150_jumper_DSC07463.jpg" alt="attachment:DSO150_jumper_DSC07463.jpg" class="attachment" width="400" /></a></p></td>
-</tr>
-</tbody>
-</table>
+![DSO150_jumper_DSC07463.jpg](https://github.com/rudi48/dso150-110-plot/blob/master/DSO150_jumper_DSC07463.jpg)
 
 <span id="line-86" class="anchor"></span>
 
@@ -281,7 +254,7 @@ I have mounted the posts with **hot glue** to the board. <span
 id="line-87" class="anchor"></span><span id="line-88"
 class="anchor"></span>
 
-<img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/alert.png" title="/!\" alt="/!\" width="15" height="15" />
+![alert](https://github.com/rudi48/dso150-110-plot/blob/master/alert.png)
 Take care about the **position**, if you place the posts more to the
 right, the **electrolyte capacitors** of the **analog board** are in the
 way. <span id="line-89" class="anchor"></span><span id="line-90"
@@ -380,7 +353,7 @@ class="anchor"></span><span id="line-130" class="anchor"></span>
 <span id="line-131" class="anchor"></span><span id="line-132"
 class="anchor"></span>
 
-<img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/alert.png" title="/!\" alt="/!\" width="15" height="15" />
+![alert](https://github.com/rudi48/dso150-110-plot/blob/master/alert.png)
 In order to use the **USB - UART converter** under **Mac OS** you need
 to install a **driver** from the manufacturer of the chip. <span
 id="line-133" class="anchor"></span>For the recommended chip **CP2102**
@@ -608,16 +581,7 @@ class="anchor"></span><span id="line-250" class="anchor"></span><span
 id="line-251" class="anchor"></span><span id="line-252"
 class="anchor"></span>
 
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><p><a href="http://www.rudiswiki.de/wiki9/JyeTechDSO150?action=AttachFile&amp;do=view&amp;target=DSO150_gnuplot_qt.png" class="attachment" title="{{attachment:DSO150_gnuplot_qt.png|attachment:DSO150_gnuplot_qt.png|width=&quot;400&quot;}}"><img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/JyeTechDSO150.png" title="attachment:DSO150_gnuplot_qt.png" alt="attachment:DSO150_gnuplot_qt.png" class="attachment" width="400" /></a></p></td>
-</tr>
-</tbody>
-</table>
+![DSO150_gnuplot_qt.png](https://github.com/rudi48/dso150-110-plot/blob/master/DSO150_gnuplot_qt.png)
 
 <span id="line-253" class="anchor"></span>
 
@@ -691,10 +655,9 @@ class="anchor"></span>
 
         <span id="line-278" class="anchor"></span>
 
-The program **dso150\_p23.py** can be seen and downloaded
-<a href="http://www.rudiswiki.de/wiki9/JyeTechDSO150?action=AttachFile&amp;do=view&amp;target=dso150_p23.py" class="attachment" title="here">here</a>.
-<span id="line-279" class="anchor"></span><span id="line-280"
-class="anchor"></span>
+The program **dso150\_p23.py** can be seen and downloaded 
+[here](https://github.com/rudi48/dso150-110-plot/blob/master/dso150_p23.py).
+
 
 **GNUplot** shows one goody in the **lower left corner** of the plot. It
 is the X-Y position of the **mouse pointer** in the **coordinate
@@ -793,7 +756,7 @@ class="anchor"></span>
 
 <span id="line-321" class="anchor"></span>
 
-<img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/alert.png" title="/!\" alt="/!\" width="15" height="15" />
+![alert](https://github.com/rudi48/dso150-110-plot/blob/master/alert.png)
 In order to use the **USB - UART converter** you need to install a
 **driver** from the manufacturer of the chip. <span id="line-322"
 class="anchor"></span>For the recommended chip **CP2102** it can be
@@ -848,16 +811,7 @@ id="line-325" class="anchor"></span>
         <span id="line-342" class="anchor"></span><span id="line-343"
         class="anchor"></span><span id="line-344" class="anchor"></span>
 
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><p><a href="http://www.rudiswiki.de/wiki9/JyeTechDSO150?action=AttachFile&amp;do=view&amp;target=dso150-110-plot.png" class="attachment" title="{{attachment:dso150-110-plot.png|attachment:dso150-110-plot.png|width=&quot;600&quot;}}"><img src="JyeTechDSO150%20-%20rudiswiki9-Dateien/JyeTechDSO150_002.png" title="attachment:dso150-110-plot.png" alt="attachment:dso150-110-plot.png" class="attachment" width="600" /></a></p></td>
-</tr>
-</tbody>
-</table>
+![dso150-110-plot.png](https://github.com/rudi48/dso150-110-plot/blob/master/dso150-110-plot.png)
 
 <span id="line-345" class="anchor"></span>
 
