@@ -12,13 +12,13 @@
 <li><a href="#specifications">Specifications</a></li>
 <li><a href="#modifications">Modifications</a>
 <ol>
-<li><a href="#rechargeable-battery-back">Rechargeable Battery Pack</a></li>
+<li><a href="#rechargeable-battery-pack">Rechargeable Battery Pack</a></li>
 <li><a href="#usb---uart-converter">USB - UART Converter</a></li>
 <li><a href="#jumpers">Jumpers</a></li>
 </ol></li>
 <li><a href="#firmware-mod">Firmware Mod</a>
 <ol>
-<li><a href="#re-Programming-dso150">Re-Programming DSO150</a></li>
+<li><a href="#re-programming-dso150">Re-Programming DSO150</a></li>
 </ol></li>
 <li><a href="#waveform-visualization">Waveform Visualization</a>
 <ol>
