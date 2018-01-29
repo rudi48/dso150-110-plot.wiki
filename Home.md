@@ -7,7 +7,7 @@
 <td><div class="table-of-contents">
 <p>Inhaltsverzeichnis</p>
 <ol>
-<li><a href="#jye_tech_dso150">JYE Tech DSO150</a>
+<li><a href="#jye-tech-dso150">JYE Tech DSO150</a>
 <ol>
 <li><a href="#Specifications">Specifications</a></li>
 <li><a href="#Modifications">Modifications</a>
