@@ -9,26 +9,24 @@
 <ol>
 <li><a href="#jye-tech-dso150">JYE Tech DSO150</a>
 <ol>
-<li><a href="#Specifications">Specifications</a></li>
-<li><a href="#Modifications">Modifications</a>
+<li><a href="#specifications">Specifications</a></li>
+<li><a href="#modifications">Modifications</a>
 <ol>
-<li><a href="#Rechargeable_Battery_Pack">Rechargeable Battery Pack</a></li>
-<li><a href="#USB_-_UART_Converter">USB - UART Converter</a></li>
-<li><a href="#Jumpers">Jumpers</a></li>
+<li><a href="#rechargeable-battery-back">Rechargeable Battery Pack</a></li>
+<li><a href="#usb---uart-converter">USB - UART Converter</a></li>
+<li><a href="#jumpers">Jumpers</a></li>
 </ol></li>
-<li><a href="#Firmware_Mod">Firmware Mod</a>
+<li><a href="#firmware-mod">Firmware Mod</a>
 <ol>
-<li><a href="#Re-Programming_DSO150">Re-Programming DSO150</a></li>
+<li><a href="#re-Programming-dso150">Re-Programming DSO150</a></li>
 </ol></li>
-<li><a href="#Waveform_Visualization">Waveform Visualization</a>
+<li><a href="#waveform-visualization">Waveform Visualization</a>
 <ol>
-<li><a href="#GNUplot_cross_platform">GNUplot cross platform</a></li>
-<li><a href="#Python_cross_platform">Python cross platform</a></li>
-<li><a href="#JYE_Firmware_113-15001-111">JYE Firmware 113-15001-111</a></li>
+<li><a href="#gnuplot-cross-platform">GNUplot cross platform</a></li>
+<li><a href="#python-cross-platform">Python cross platform</a></li>
+<li><a href="#jye-firmware-113-15001-111">JYE Firmware 113-15001-111</a></li>
 </ol></li>
-<li><a href="#Links">Links</a></li>
-<li><a href="#Contact_Email">Contact Email</a></li>
-<li><a href="#Liste_der_Seiten_in_dieser_category:">Liste der Seiten in dieser category:</a></li>
+<li><a href="#links">Links</a></li>
 </ol></li>
 </ol>
 </div></td>
