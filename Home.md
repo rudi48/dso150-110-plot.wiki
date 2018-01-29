@@ -936,7 +936,7 @@ class="anchor"></span><span id="line-382" class="anchor"></span>
 The program **dso150-110.py** to capture the **waveform data** and
 **plot waveform and data** can be seen and
 [downloaded here](https://github.com/rudi48/dso150-110-plot/blob/master/dso150-110-plot.py)
-![downloaded here](https://github.com/rudi48/dso150-110-plot/blob/master/dso150-110-plot.py)
+
 The following **command line options** can be used: <span id="line-383"
 class="anchor"></span><span id="line-384" class="anchor"></span><span
 id="line-385" class="anchor"></span><span id="line-386"
