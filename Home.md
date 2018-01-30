@@ -84,7 +84,7 @@ Since firmware **version 113-15001-110** it is necessary, to ask for an
 **activation code** via Email. You need to send the **8 character code**
 (board PID = PCB IDentity) which is on a **bar-code label** on the main
 PCB via Email to
-<a href="mailto:jyetek@gmail.com" class="mailto">yjyetek@gmail.com</a>,
+<a href="mailto:jyetek@gmail.com" class="mailto">jyetek@gmail.com</a>,
 asking for the **activation code** (4 digits). After several
 Power-On-Resets the software asks for the **activation code**. If you do
 not enter this number, the rotary encoder will appear malfunction. <span
