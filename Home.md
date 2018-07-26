@@ -25,6 +25,7 @@
 <li><a href="#gnuplot-cross-platform">GNUplot cross platform</a></li>
 <li><a href="#python-cross-platform">Python cross platform</a></li>
 <li><a href="#jye-firmware-113-15001-111">JYE Firmware 113-15001-111</a></li>
+<li><a href="#windows-use">Windows use</a></li>
 </ol></li>
 <li><a href="#links">Links</a></li>
 </ol></li>
@@ -905,6 +906,40 @@ class="anchor"></span><span id="line-390" class="anchor"></span>
 
 <span id="line-391" class="anchor"></span><span id="line-392"
 class="anchor"></span><span id="line-393" class="anchor"></span>
+
+
+#### Windows use
+<span id="line-400" class="anchor"></span>
+In order to make the call of the Python program easy, you can create a **batch file** and place a **link file** on the **Desktop**.
+* Create a **folder** with the name DSO150.
+* Create a new **Textfile**, named **DSO150.bat** in your DSO150 folder, and insert the following text with the **Text Editor**:
+```
+REM DSO150 read out and plot
+REM 2018-07-21
+python dso150-110-plot.py -dp
+```
+* Rename the **file extension** from .txt to **.bat**.
+* Draw the file from the **Explorer window** to the **Desktop** while holding the **ALT key**. That will create a **Link file** to the batch file. With a mouse **double-click** on the **icon** on the desktop the Python program will start.
+
+* The Python 3 interpreter, if not already installed, can be downloaded from [[https://www.python.org/downloads/release/python-370/|python.org]].
+  * While installing take care to add the Python interpreter path to the **Windows PATH** environment variable.
+  * After installation you need to install the **Serial library** for Python:
+```
+# In the terminal (cmd.exe)
+$ pip install pyserial
+```
+* GNUplot can be downloaded from [[https://www.heise.de/download/product/gnuplot-1986/download|heise.de]]. Take care to select the right version: Windows 32 or 64 bit.
+  * When installing you need to select the options (see screen shot [[https://superuser.com/questions/1042480/execute-gnuplot-from-cmd|here]]):
+    * Select gnuplot's default terminal: **mark qt**
+    * **Mark**: Select application directory to your PATH environment variable
+    * **Reboot Windows** to make the variable PATH change active.
+* Connect the DSO150 with a **Micro-USB** cable to an USB Port on your Windows computer.
+  * Find out with the **Device manager** (Geräte Manager) whitch **Serial port** is dedicated (e.g. COM3 or COM4)
+  * If it is not **COM3**, please edit the Python program **dso110-plot.py**, in line 36 the **COM** port number.
+* Now with a mouse double click the Python program should start, you see in the terminal window a count down from 60 seconds.
+  * Press buttons **V/DIV** and **ADJ** simultaneously to start the data transmission.
+  * The count down stops, and after a few seconds you will see the **data plot**.
+  * With a click on the leftmost **icon** (arrorw) you can export the plot in several formats.
 
 ### Links
 
