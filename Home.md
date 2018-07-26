@@ -921,15 +921,15 @@ python dso150-110-plot.py -dp
 * Rename the **file extension** from .txt to **.bat**.
 * Draw the file from the **Explorer window** to the **Desktop** while holding the **ALT key**. That will create a **Link file** to the batch file. With a mouse **double-click** on the **icon** on the desktop the Python program will start.
 
-* The Python 3 interpreter, if not already installed, can be downloaded from [[https://www.python.org/downloads/release/python-370/|python.org]].
+* The Python 3 interpreter, if not already installed, can be downloaded from [python.org](https://www.python.org/downloads/release/python-370/).
   * While installing take care to add the Python interpreter path to the **Windows PATH** environment variable.
   * After installation you need to install the **Serial library** for Python:
 ```
 # In the terminal (cmd.exe)
 $ pip install pyserial
 ```
-* GNUplot can be downloaded from [[https://www.heise.de/download/product/gnuplot-1986/download|heise.de]]. Take care to select the right version: Windows 32 or 64 bit.
-  * When installing you need to select the options (see screen shot [[https://superuser.com/questions/1042480/execute-gnuplot-from-cmd|here]]):
+* GNUplot can be downloaded from [heise.de](https://www.heise.de/download/product/gnuplot-1986/download). Take care to select the right version: Windows 32 or 64 bit.
+  * When installing you need to select the options (see screen shot [here](https://www.heise.de/download/product/gnuplot-1986/download)):
     * Select gnuplot's default terminal: **mark qt**
     * **Mark**: Select application directory to your PATH environment variable
     * **Reboot Windows** to make the variable PATH change active.
