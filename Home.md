@@ -833,7 +833,7 @@ program in a **Terminal program** with: <span id="line-351"
 class="anchor"></span><span id="line-352" class="anchor"></span><span
 id="line-353" class="anchor"></span>
 
-    $ dso150-110.py -dp
+    $ dso150-110-plot.py -dp
 
 <span id="line-354" class="anchor"></span>
 
@@ -886,7 +886,7 @@ id="line-379" class="anchor"></span>
 <span id="line-380" class="anchor"></span><span id="line-381"
 class="anchor"></span><span id="line-382" class="anchor"></span>
 
-The program **dso150-110.py** to capture the **waveform data** and
+The program **dso150-110-plot.py** to capture the **waveform data** and
 **plot waveform and data** can be seen and
 [downloaded here](https://github.com/rudi48/dso150-110-plot/blob/master/dso150-110-plot.py)
 
